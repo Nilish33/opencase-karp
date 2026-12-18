@@ -1,0 +1,12 @@
+{
+  "assets": [],
+  "caseDigest": "f845195cb9705d1007d81399734b1ebcfa07f31ee58864a3863a4b911ebea38a",
+  "caseId": "official.son-prova",
+  "caseVersion": "0.4.2",
+  "integrity": {
+    "algorithm": "sha256",
+    "manifest": "a1f422dd2cbb81cd95486bd5312def83082fd64db3174988291090109e4151af"
+  },
+  "publicManifestDigest": "d0e0a9ef500522a69b61edc28eaa24fa97ead823399db7e0d6e13fcf8ad6f06d",
+  "schema": "case-asset-delivery/v0.1"
+}

@@ -1,0 +1,50 @@
+{
+  "assets": [],
+  "case": {
+    "durationMinutes": 40,
+    "finalConclusion": "first-write-wins",
+    "id": "community.fka.yedi-dakika",
+    "locale": "en",
+    "mode": "elastic",
+    "synopsis": "A red interview file disappears from a newsroom. The lobby recording first points to a visitor leaving after an argument, but the video, printer, and building records disagree about the timing. The file is among confidential boxes due for pickup at 21:45.",
+    "time": {
+      "date": "2026-08-15",
+      "startMinute": 1270,
+      "startsAt": "21:10",
+      "timezone": "Europe/Istanbul"
+    },
+    "title": "Seven Minutes",
+    "version": "0.4.2"
+  },
+  "cast": {
+    "leyla": {
+      "client": true,
+      "contact_source": "Verified during the opening case call",
+      "name": "Leyla Erdem",
+      "operator": "Marmara Mobile",
+      "phone": "+90 555 000 21 10",
+      "role": "Editor-in-Chief"
+    }
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "assets": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "manifest": "162da5e62bdb93ca14aa625b1878b38ef58832dbc5475261842df74804f58ad8"
+  },
+  "opening": {
+    "call": {
+      "from": "leyla",
+      "text": "The red file is gone. I argued about payment with someone visiting during the evening shift, and he walked out; the lobby camera shows him leaving, but I have not exported any record yet. Publishing coordinator Nihan is still at the newsroom too. The file contains the only clean copy of an unpublished interview. The blue confidential boxes will be collected at 21:45 and taken straight to the shredder. I can access the newsroom systems; tell me which record you want first."
+    },
+    "evidence": []
+  },
+  "places": {
+    "floor_four": "Fourth floor",
+    "karakoy_cafe": "Karaköy Coffee",
+    "lobby": "Lobby",
+    "newsroom": "Newsroom",
+    "service_corridor": "Service corridor",
+    "shredding_center": "Central shredding facility"
+  },
+  "schema": "case-public/v0.2"
+}

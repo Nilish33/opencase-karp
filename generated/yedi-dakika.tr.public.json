@@ -1,0 +1,50 @@
+{
+  "assets": [],
+  "case": {
+    "durationMinutes": 40,
+    "finalConclusion": "first-write-wins",
+    "id": "community.fka.yedi-dakika",
+    "locale": "tr",
+    "mode": "elastic",
+    "synopsis": "Haber merkezindeki kırmızı röportaj dosyası kaybolur. Lobi kaydı ilk bakışta tartışmanın ardından ayrılan bir ziyaretçiyi işaret eder; fakat görüntü, yazıcı ve bina kayıtlarının zamanları birbiriyle uyuşmaz. Dosya, saat 21:45'te alınacak gizli evrak kutuları arasındadır.",
+    "time": {
+      "date": "2026-08-15",
+      "startMinute": 1270,
+      "startsAt": "21:10",
+      "timezone": "Europe/Istanbul"
+    },
+    "title": "Yedi Dakika",
+    "version": "0.4.2"
+  },
+  "cast": {
+    "leyla": {
+      "client": true,
+      "contact_source": "Vaka açılış aramasında doğrulandı",
+      "name": "Leyla Erdem",
+      "operator": "Marmara Mobile",
+      "phone": "+90 555 000 21 10",
+      "role": "Genel Yayın Editörü"
+    }
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "assets": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "manifest": "71cb925a018a2625f25504c20cb0bba3ac355223888d15309518643ef0548a00"
+  },
+  "opening": {
+    "call": {
+      "from": "leyla",
+      "text": "Kırmızı dosya yok. Akşam vardiyasında dışarıdan gelen biriyle ödeme yüzünden tartıştım ve o çekip gitti; lobi kamerasında çıkışı görünüyor ama henüz hiçbir kaydı dışarı aktarmadım. Yayın koordinatörü Nihan da hâlâ haber merkezinde. Dosyada yayımlanmamış röportajın tek temiz çıktısı var. Mavi gizli evrak kutuları 21:45'te alınacak ve doğruca öğütücüye gidecek. Haber merkezi sistemlerine erişimim var; önce hangi kaydı istediğini söyle."
+    },
+    "evidence": []
+  },
+  "places": {
+    "floor_four": "Dördüncü kat",
+    "karakoy_cafe": "Karaköy Kahve",
+    "lobby": "Lobi",
+    "newsroom": "Haber Merkezi",
+    "service_corridor": "Servis koridoru",
+    "shredding_center": "Merkez öğütme tesisi"
+  },
+  "schema": "case-public/v0.2"
+}

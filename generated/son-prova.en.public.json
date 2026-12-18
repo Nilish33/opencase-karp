@@ -1,0 +1,51 @@
+{
+  "assets": [],
+  "case": {
+    "durationMinutes": 60,
+    "finalConclusion": "first-write-wins",
+    "id": "official.son-prova",
+    "locale": "en",
+    "mode": "elastic",
+    "synopsis": "Director Orhan Demir dies after falling through an open stage hatch during rehearsal. Conflicting accounts, volatile digital records, and a rushed police response leave little time to reconstruct who prepared the fall.",
+    "time": {
+      "date": "2026-10-17",
+      "startMinute": 1295,
+      "startsAt": "21:35",
+      "timezone": "Europe/Istanbul"
+    },
+    "title": "Final Rehearsal",
+    "version": "0.4.2"
+  },
+  "cast": {
+    "ekin": {
+      "client": true,
+      "contact_source": "Opening case call",
+      "name": "Ekin Soylu",
+      "operator": "Marmara Mobil",
+      "phone": "+90 555 000 21 01",
+      "role": "Theatre manager"
+    }
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "assets": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "manifest": "fe2ff60ad66d023d5be9eb260731a4738729bc1fdfb5fd65c3166363975cc931"
+  },
+  "opening": {
+    "call": {
+      "from": "ekin",
+      "text": "Orhan Demir died after falling through the stage hatch during rehearsal. Police plan to detain stage manager Baran after fifty-five investigation minutes, and Orhan's production workspace is queued for deletion. Lead actor Leyla and producer Selin are still at the theatre; Selin plans to leave within the hour. I can release the scene report and automation export; choose what to request and whom to question before the records and witnesses disappear."
+    },
+    "evidence": []
+  },
+  "places": {
+    "backstage": "Backstage",
+    "control_booth": "Automation booth",
+    "costume_room": "Costume room",
+    "interview_studio": "Interview studio",
+    "main_stage": "Main stage",
+    "opposite_cafe": "Café across the street",
+    "stage_left": "Stage left"
+  },
+  "schema": "case-public/v0.2"
+}

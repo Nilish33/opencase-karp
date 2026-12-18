@@ -1,0 +1,12 @@
+{
+  "assets": [],
+  "caseDigest": "940f173aafdc85d0dee415bb17987e36ef0374250c582c5b83ac2e9a8206fc4f",
+  "caseId": "community.fka.yedi-dakika",
+  "caseVersion": "0.4.2",
+  "integrity": {
+    "algorithm": "sha256",
+    "manifest": "7595b777d8f35ff677fc707188ee2986b84a38755e937e1ac6bfd8f07d398e61"
+  },
+  "publicManifestDigest": "71cb925a018a2625f25504c20cb0bba3ac355223888d15309518643ef0548a00",
+  "schema": "case-asset-delivery/v0.1"
+}

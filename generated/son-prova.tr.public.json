@@ -1,0 +1,51 @@
+{
+  "assets": [],
+  "case": {
+    "durationMinutes": 60,
+    "finalConclusion": "first-write-wins",
+    "id": "official.son-prova",
+    "locale": "tr",
+    "mode": "elastic",
+    "synopsis": "Yönetmen Orhan Demir prova sırasında açılan sahne kapağından düşerek ölür. Çelişkili ifadeler, silinmek üzere olan dijital kayıtlar ve acele eden polis, düşüşü kimin hazırladığını çözmek için çok az zaman bırakır.",
+    "time": {
+      "date": "2026-10-17",
+      "startMinute": 1295,
+      "startsAt": "21:35",
+      "timezone": "Europe/Istanbul"
+    },
+    "title": "Son Prova",
+    "version": "0.4.2"
+  },
+  "cast": {
+    "ekin": {
+      "client": true,
+      "contact_source": "Vaka açılış araması",
+      "name": "Ekin Soylu",
+      "operator": "Marmara Mobil",
+      "phone": "+90 555 000 21 01",
+      "role": "Tiyatro müdürü"
+    }
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "assets": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "manifest": "d0e0a9ef500522a69b61edc28eaa24fa97ead823399db7e0d6e13fcf8ad6f06d"
+  },
+  "opening": {
+    "call": {
+      "from": "ekin",
+      "text": "Orhan Demir prova sırasında sahne kapağından düşerek öldü. Polis, elli beş soruşturma dakikası içinde sahne amiri Baran'ı gözaltına alacak; Orhan'ın yapım çalışma alanı da silinme kuyruğunda. Başrol oyuncusu Leyla ile yapımcı Selin hâlâ tiyatroda; Selin bir saat içinde ayrılacak. Sahne inceleme raporunu ve otomasyon dışa aktarımını açabilirim. Kayıtlar ve tanıklar kaybolmadan önce neyi isteyeceğine ve kiminle konuşacağına sen karar ver."
+    },
+    "evidence": []
+  },
+  "places": {
+    "backstage": "Kulis",
+    "control_booth": "Otomasyon kabini",
+    "costume_room": "Kostüm odası",
+    "interview_studio": "Röportaj stüdyosu",
+    "main_stage": "Ana sahne",
+    "opposite_cafe": "Karşı Kafe",
+    "stage_left": "Sahne solu"
+  },
+  "schema": "case-public/v0.2"
+}

@@ -1,0 +1,160 @@
+{
+  "cases": [
+    {
+      "assets": [],
+      "case": {
+        "durationMinutes": 60,
+        "finalConclusion": "first-write-wins",
+        "id": "official.son-prova",
+        "locale": "tr",
+        "mode": "elastic",
+        "synopsis": "Yönetmen Orhan Demir prova sırasında açılan sahne kapağından düşerek ölür. Çelişkili ifadeler, silinmek üzere olan dijital kayıtlar ve acele eden polis, düşüşü kimin hazırladığını çözmek için çok az zaman bırakır.",
+        "time": {
+          "date": "2026-10-17",
+          "startMinute": 1295,
+          "startsAt": "21:35",
+          "timezone": "Europe/Istanbul"
+        },
+        "title": "Son Prova",
+        "version": "0.4.2"
+      },
+      "cast": {
+        "ekin": {
+          "client": true,
+          "contact_source": "Vaka açılış araması",
+          "name": "Ekin Soylu",
+          "operator": "Marmara Mobil",
+          "phone": "+90 555 000 21 01",
+          "role": "Tiyatro müdürü"
+        }
+      },
+      "integrity": {
+        "algorithm": "sha256",
+        "assets": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "manifest": "d0e0a9ef500522a69b61edc28eaa24fa97ead823399db7e0d6e13fcf8ad6f06d"
+      },
+      "opening": {
+        "call": {
+          "from": "ekin",
+          "text": "Orhan Demir prova sırasında sahne kapağından düşerek öldü. Polis, elli beş soruşturma dakikası içinde sahne amiri Baran'ı gözaltına alacak; Orhan'ın yapım çalışma alanı da silinme kuyruğunda. Başrol oyuncusu Leyla ile yapımcı Selin hâlâ tiyatroda; Selin bir saat içinde ayrılacak. Sahne inceleme raporunu ve otomasyon dışa aktarımını açabilirim. Kayıtlar ve tanıklar kaybolmadan önce neyi isteyeceğine ve kiminle konuşacağına sen karar ver."
+        },
+        "evidence": []
+      },
+      "places": {
+        "backstage": "Kulis",
+        "control_booth": "Otomasyon kabini",
+        "costume_room": "Kostüm odası",
+        "interview_studio": "Röportaj stüdyosu",
+        "main_stage": "Ana sahne",
+        "opposite_cafe": "Karşı Kafe",
+        "stage_left": "Sahne solu"
+      },
+      "schema": "case-public/v0.2"
+    },
+    {
+      "assets": [],
+      "case": {
+        "durationMinutes": 40,
+        "finalConclusion": "first-write-wins",
+        "id": "community.fka.yedi-dakika",
+        "locale": "tr",
+        "mode": "elastic",
+        "synopsis": "Haber merkezindeki kırmızı röportaj dosyası kaybolur. Lobi kaydı ilk bakışta tartışmanın ardından ayrılan bir ziyaretçiyi işaret eder; fakat görüntü, yazıcı ve bina kayıtlarının zamanları birbiriyle uyuşmaz. Dosya, saat 21:45'te alınacak gizli evrak kutuları arasındadır.",
+        "time": {
+          "date": "2026-08-15",
+          "startMinute": 1270,
+          "startsAt": "21:10",
+          "timezone": "Europe/Istanbul"
+        },
+        "title": "Yedi Dakika",
+        "version": "0.4.2"
+      },
+      "cast": {
+        "leyla": {
+          "client": true,
+          "contact_source": "Vaka açılış aramasında doğrulandı",
+          "name": "Leyla Erdem",
+          "operator": "Marmara Mobile",
+          "phone": "+90 555 000 21 10",
+          "role": "Genel Yayın Editörü"
+        }
+      },
+      "integrity": {
+        "algorithm": "sha256",
+        "assets": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "manifest": "71cb925a018a2625f25504c20cb0bba3ac355223888d15309518643ef0548a00"
+      },
+      "opening": {
+        "call": {
+          "from": "leyla",
+          "text": "Kırmızı dosya yok. Akşam vardiyasında dışarıdan gelen biriyle ödeme yüzünden tartıştım ve o çekip gitti; lobi kamerasında çıkışı görünüyor ama henüz hiçbir kaydı dışarı aktarmadım. Yayın koordinatörü Nihan da hâlâ haber merkezinde. Dosyada yayımlanmamış röportajın tek temiz çıktısı var. Mavi gizli evrak kutuları 21:45'te alınacak ve doğruca öğütücüye gidecek. Haber merkezi sistemlerine erişimim var; önce hangi kaydı istediğini söyle."
+        },
+        "evidence": []
+      },
+      "places": {
+        "floor_four": "Dördüncü kat",
+        "karakoy_cafe": "Karaköy Kahve",
+        "lobby": "Lobi",
+        "newsroom": "Haber Merkezi",
+        "service_corridor": "Servis koridoru",
+        "shredding_center": "Merkez öğütme tesisi"
+      },
+      "schema": "case-public/v0.2"
+    }
+  ],
+  "packages": [
+    {
+      "assetManifestDigest": "a1f422dd2cbb81cd95486bd5312def83082fd64db3174988291090109e4151af",
+      "assetManifestUrl": "./son-prova.assets.json",
+      "caseDigest": "f845195cb9705d1007d81399734b1ebcfa07f31ee58864a3863a4b911ebea38a",
+      "caseId": "official.son-prova",
+      "caseVersion": "0.4.2",
+      "defaultLocale": "tr",
+      "locales": [
+        {
+          "locale": "en",
+          "manifestDigest": "fe2ff60ad66d023d5be9eb260731a4738729bc1fdfb5fd65c3166363975cc931",
+          "manifestUrl": "./son-prova.en.public.json"
+        },
+        {
+          "locale": "tr",
+          "manifestDigest": "d0e0a9ef500522a69b61edc28eaa24fa97ead823399db7e0d6e13fcf8ad6f06d",
+          "manifestUrl": "./son-prova.tr.public.json"
+        }
+      ],
+      "manifestDigest": "d0e0a9ef500522a69b61edc28eaa24fa97ead823399db7e0d6e13fcf8ad6f06d",
+      "manifestUrl": "./son-prova.public.json",
+      "packageDigest": "0ffa9382a4cab917a0dbc55c6d6ba84eb45186d4dfb2c585b9758037ed8b22bf",
+      "runtimeDigest": "ecd6c1cf7f024d1e89c0b0b53d39dec599a9839dfc383ceda020db358497492b",
+      "runtimeUrl": "./son-prova.runtime.json",
+      "slug": "son-prova"
+    },
+    {
+      "assetManifestDigest": "7595b777d8f35ff677fc707188ee2986b84a38755e937e1ac6bfd8f07d398e61",
+      "assetManifestUrl": "./yedi-dakika.assets.json",
+      "caseDigest": "940f173aafdc85d0dee415bb17987e36ef0374250c582c5b83ac2e9a8206fc4f",
+      "caseId": "community.fka.yedi-dakika",
+      "caseVersion": "0.4.2",
+      "defaultLocale": "tr",
+      "locales": [
+        {
+          "locale": "en",
+          "manifestDigest": "162da5e62bdb93ca14aa625b1878b38ef58832dbc5475261842df74804f58ad8",
+          "manifestUrl": "./yedi-dakika.en.public.json"
+        },
+        {
+          "locale": "tr",
+          "manifestDigest": "71cb925a018a2625f25504c20cb0bba3ac355223888d15309518643ef0548a00",
+          "manifestUrl": "./yedi-dakika.tr.public.json"
+        }
+      ],
+      "manifestDigest": "71cb925a018a2625f25504c20cb0bba3ac355223888d15309518643ef0548a00",
+      "manifestUrl": "./yedi-dakika.public.json",
+      "packageDigest": "4caf62fcec36cea525b858aeaeefe3bd45974a34098fa59e108f5c234fd5e809",
+      "runtimeDigest": "74d8bc24f88914f2725d3f184626b6efcd286b82a82c86bc6c571a5105ae3a01",
+      "runtimeUrl": "./yedi-dakika.runtime.json",
+      "slug": "yedi-dakika"
+    }
+  ],
+  "schema": "case-public-index/v0.3"
+}
